@@ -1,0 +1,26 @@
+{
+  "habits": [
+    {
+      "name": "reading",
+      "log": [
+        "2025-08-17"
+      ]
+    },
+    {
+      "name": "badminton",
+      "log": []
+    },
+    {
+      "name": "movies",
+      "log": []
+    },
+    {
+      "name": "sitcoms",
+      "log": []
+    },
+    {
+      "name": "typing",
+      "log": []
+    }
+  ]
+}
